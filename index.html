@@ -35,11 +35,26 @@
   .flag-dot{width:9px;height:9px;border-radius:2px 2px 2px 0;transform:rotate(0deg);flex:none;}
 
   /* card sections */
-  .grid{display:grid;grid-template-columns:1fr;gap:20px;margin-top:22px;}
+  .grid-all{
+    display:grid;
+    grid-template-columns:1fr;
+    grid-template-areas:
+      "form"
+      "list"
+      "calendar";
+    gap:20px;
+    margin-top:22px;
+  }
+  .card-form{grid-area:form;}
+  .card-list{grid-area:list;}
+  .card-calendar{grid-area:calendar;}
   @media (min-width:761px){
-    .grid{grid-template-columns:1.3fr 1fr;}
-    .card-calendar{order:1;}
-    .card-form{order:2;}
+    .grid-all{
+      grid-template-columns:1.3fr 1fr;
+      grid-template-areas:
+        "calendar form"
+        "list list";
+    }
   }
 
   .card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:22px 22px 24px;}
@@ -108,7 +123,7 @@
     </svg>
   </div>
 
-  <div class="grid">
+  <div class="grid-all">
     <div class="card card-form">
       <h2>Nova reserva</h2>
       <label for="nome">Quem vai reservar</label>
@@ -130,6 +145,11 @@
       <button class="submit" id="submitBtn">Reservar</button>
     </div>
 
+    <div class="card card-list">
+      <h2>Próximas reservas</h2>
+      <ul class="list" id="upcomingList"><li class="empty-state">Carregando...</li></ul>
+    </div>
+
     <div class="card card-calendar">
       <div class="cal-nav">
         <button id="prevMonth" aria-label="Mês anterior">&#8249;</button>
@@ -141,11 +161,6 @@
       </div>
       <div class="days" id="daysGrid"><div class="loading">Carregando calendário...</div></div>
     </div>
-  </div>
-
-  <div class="card" style="margin-top:20px;">
-    <h2>Próximas reservas</h2>
-    <ul class="list" id="upcomingList"><li class="empty-state">Carregando...</li></ul>
   </div>
 
   <div class="shared-note">Site aberto — sem necessidade de login. Todas as reservas ficam visíveis para as 8 pessoas cadastradas nesta casa.</div>
