@@ -367,5 +367,47 @@
   }
  ],
  "melhor": "p4",
- "melhor_motivo": "Voo direto (~9h), sem conexão com os gêmeos de 3 anos, e só ~R$ 950 a mais por pessoa que a mais barata."
+ "melhor_motivo": "Voo direto (~9h), sem conexão com os gêmeos de 3 anos, e só ~R$ 950 a mais por pessoa que a mais barata.",
+ "parques": [
+  {
+   "id": "q1",
+   "nome": "Disney 4 dias (1 parque/dia)",
+   "parques": "Magic Kingdom, EPCOT, Hollywood Studios, Animal Kingdom",
+   "usd_adulto": 674,
+   "usd_crianca": 654,
+   "obs": "Média de 2027 (faixa US$ 522–773 adulto); crianças 3–9 ~3% menos",
+   "fonte": "WDW Prep School",
+   "url": "https://wdwprepschool.com/how-much-does-it-cost-to-go-to-disney-world/"
+  },
+  {
+   "id": "q2",
+   "nome": "Universal 4 dias (park-to-park)",
+   "parques": "Universal Studios, Islands of Adventure, Epic Universe",
+   "usd_adulto": 426,
+   "usd_crianca": 412,
+   "obs": "A partir de; inclui Hogwarts Express entre parques",
+   "fonte": "Theme Park Direct",
+   "url": "https://www.themeparkdirect.com/tickets/universal-park-to-park-tickets"
+  },
+  {
+   "id": "q3",
+   "nome": "Disney 2 dias + Universal 2 dias",
+   "parques": "2 parques Disney + Epic Universe e 1 dia Universal",
+   "usd_adulto": 655,
+   "usd_crianca": 635,
+   "obs": "Disney 2 dias média ~US$ 341 + Universal 2 dias c/ Epic US$ 314",
+   "fonte": "Inside the Magic / Theme Park Shark",
+   "url": "https://themeparkshark.com/guides/universal-orlando-ticket-prices"
+  },
+  {
+   "id": "q4",
+   "nome": "Disney 4 dias + Universal 4 dias",
+   "parques": "Os 4 da Disney + os 3 da Universal",
+   "usd_adulto": 1100,
+   "usd_crianca": 1066,
+   "obs": "Soma das duas opções de 4 dias (8 dias de parque)",
+   "fonte": "WDW Prep School + Theme Park Direct",
+   "url": "https://wdwprepschool.com/how-much-does-it-cost-to-go-to-disney-world/"
+  }
+ ]
 }
