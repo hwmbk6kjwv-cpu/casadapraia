@@ -1,0 +1,369 @@
+{
+ "atualizado": "29/11/2026",
+ "cambio": 5.3,
+ "precos": [
+  {
+   "id": "p1",
+   "rota": "São Paulo (GRU) → Orlando (MCO)",
+   "cia": "Várias cias",
+   "datas": "abril (mín.)",
+   "escalas": "1 escala",
+   "mala": "Verificar",
+   "preco_pp": 2487,
+   "fonte": "Turismocity",
+   "url": "https://www.turismocity.com.br/passagens-aereas-para-MCO-orlando"
+  },
+  {
+   "id": "p2",
+   "rota": "São Paulo (GRU) → Orlando-Sanford (SFB)",
+   "cia": "Arajet",
+   "datas": "abril (mín.)",
+   "escalas": "1 escala",
+   "mala": "Não",
+   "preco_pp": 2532,
+   "fonte": "Flightlist",
+   "url": "https://www.flightlist.io/pt-br/voos/brasil-br-para-orlando-orl/"
+  },
+  {
+   "id": "p3",
+   "rota": "São Paulo (GRU) → Tampa (TPA)",
+   "cia": "Copa",
+   "datas": "03/04–10/04",
+   "escalas": "1 escala",
+   "mala": "Verificar",
+   "preco_pp": 2566,
+   "fonte": "Decolar",
+   "url": "https://www.decolar.com/passagens-aereas/tpa/passagens-para-tampa"
+  },
+  {
+   "id": "p4",
+   "rota": "Campinas (VCP) → Fort Lauderdale (FLL)",
+   "cia": "Azul",
+   "datas": "05/04–13/04",
+   "escalas": "Direto",
+   "mala": "Verificar",
+   "preco_pp": 3443,
+   "fonte": "Decolar",
+   "url": "https://www.decolar.com/passagens-aereas/mia/passagens-aereas-para-miami"
+  },
+  {
+   "id": "p5",
+   "rota": "Curitiba (CWB) → Miami (MIA)",
+   "cia": "GOL",
+   "datas": "09/04–18/04",
+   "escalas": "1 escala",
+   "mala": "Verificar",
+   "preco_pp": 3702,
+   "fonte": "Skyscanner",
+   "url": "https://www.skyscanner.com.br/rotas/cwb/mia/curitiba-para-internacional-de-miami.html"
+  },
+  {
+   "id": "p6",
+   "rota": "São Paulo (GRU) → Orlando (MCO)",
+   "cia": "American",
+   "datas": "08/04–19/04",
+   "escalas": "1 escala",
+   "mala": "Verificar",
+   "preco_pp": 4644,
+   "fonte": "aa.com",
+   "url": "https://www.aa.com/pt-br/voos-de-sao-paulo-para-orlando"
+  },
+  {
+   "id": "p7",
+   "rota": "São Paulo (GRU) → Orlando (MCO)",
+   "cia": "Azul",
+   "datas": "07/04–11/04",
+   "escalas": "Direto",
+   "mala": "Verificar",
+   "preco_pp": 5651,
+   "fonte": "voeazul.com.br",
+   "url": "https://passagens.voeazul.com.br/pt/voos-internacionais"
+  }
+ ],
+ "historico": [
+  {
+   "data": "2026-11-29",
+   "menor_pp": 2487
+  }
+ ],
+ "hospedagem": [
+  {
+   "id": "h1",
+   "casa": "Villa Bella Vida, piscina própria (dorme 10)",
+   "quartos": "5q / 4 banh.",
+   "brl_noite": 848,
+   "fonte": "FloridaRentalByOwners",
+   "url": "https://www.floridarentalbyowners.com/locations/central-disney/kissimmee"
+  },
+  {
+   "id": "h2",
+   "casa": "Casa 9 quartos, piscina + spa + game room (dorme 18)",
+   "quartos": "9q / 6 banh.",
+   "brl_noite": 1314,
+   "fonte": "FloridaRentalByOwners",
+   "url": "https://www.floridarentalbyowners.com/locations/central-disney/kissimmee"
+  },
+  {
+   "id": "h3",
+   "casa": "Casa 5 quartos temáticos, piscina",
+   "quartos": "5q / 4 banh.",
+   "brl_noite": 1261,
+   "fonte": "HouseStay",
+   "url": "https://www.housestay.com/homes/kissimmee/61722"
+  },
+  {
+   "id": "h4",
+   "casa": "Solara Resort 9 quartos (dorme 22) — preço de agosto",
+   "quartos": "9q / 6 banh.",
+   "brl_noite": 761,
+   "fonte": "Vrbo",
+   "url": "https://www.vrbo.com/pt-br/imovel/p7843859"
+  },
+  {
+   "id": "h5",
+   "casa": "Storey Lake 5 quartos, piscina + vista lago",
+   "quartos": "5q",
+   "brl_noite": 2279,
+   "fonte": "VacationRenter",
+   "url": "https://www.vacationrenter.com/p/413075744"
+  }
+ ],
+ "cruzeiros": [
+  {
+   "id": "c1",
+   "navio": "Norwegian Escape",
+   "porto": "Port Canaveral",
+   "datas": "16–19/04",
+   "noites": "3",
+   "roteiro": "Port Canaveral → Bahamas → Port Canaveral (paradas: confirmar)",
+   "usd_pp": 149,
+   "fonte": "Cruisebound",
+   "url": "https://www.cruisebound.com/lp/book-3-night-cruises-to-the-bahamas-from-port-canaveral-florida"
+  },
+  {
+   "id": "c2",
+   "navio": "Carnival Glory",
+   "porto": "Port Canaveral",
+   "datas": "Várias datas",
+   "noites": "3",
+   "roteiro": "Port Canaveral → Celebration Key → Port Canaveral",
+   "usd_pp": 222,
+   "fonte": "CruiseCheap",
+   "url": "https://www.cruisecheap.com/cruises/bahamas-cruises.html"
+  },
+  {
+   "id": "c3",
+   "navio": "MSC Seashore",
+   "porto": "Port Canaveral",
+   "datas": "08/04",
+   "noites": "3–4",
+   "roteiro": "Port Canaveral → Nassau → Ocean Cay → Port Canaveral (confirmar)",
+   "usd_pp": 350,
+   "fonte": "Taoticket",
+   "url": "https://www.taoticket.com/en_US/port-cruise/port-canaveral/april"
+  },
+  {
+   "id": "c4",
+   "navio": "Royal Caribbean Utopia of the Seas",
+   "porto": "Port Canaveral",
+   "datas": "A partir de 23/04",
+   "noites": "3",
+   "roteiro": "Port Canaveral → Nassau → Perfect Day at CocoCay → Port Canaveral",
+   "usd_pp": 587,
+   "fonte": "CruiseWeb",
+   "url": "https://cruiseweb.com/cruise-lines/royal-caribbean-international/ship-utopia-of-the-seas/3-nights-bahamas-and-perfect-day-cruise"
+  },
+  {
+   "id": "c5",
+   "navio": "Royal Caribbean Wonder of the Seas",
+   "porto": "Miami",
+   "datas": "16–19/04",
+   "noites": "3",
+   "roteiro": "Miami → Nassau → Perfect Day at CocoCay → Miami",
+   "usd_pp": 633,
+   "fonte": "CruiseSheet",
+   "url": "https://cruisesheet.com/royal-caribbean-wonder-of-the-seas-3-night-miami-roundtrip-april-16-2027"
+  }
+ ],
+ "carros": [
+  {
+   "id": "k1",
+   "combo": "2 minivans 7 lugares (Voyager/Pacifica)",
+   "diaria_a": 253,
+   "diaria_b": 253,
+   "fonte": "Kayak",
+   "url": "https://www.kayak.com.br/aluguel-de-vans-de-7-lugares-em-Orlando.9900.7-lcv.ksp"
+  },
+  {
+   "id": "k2",
+   "combo": "1 minivan + 1 carro grande/SUV",
+   "diaria_a": 253,
+   "diaria_b": 285,
+   "fonte": "Kayak",
+   "url": "https://www.kayak.com.br/aluguel-de-vans-de-7-lugares-em-Orlando.9900.7-lcv.ksp"
+  },
+  {
+   "id": "k3",
+   "combo": "2 carros grandes/SUV",
+   "diaria_a": 285,
+   "diaria_b": 285,
+   "fonte": "Momondo",
+   "url": "https://www.momondo.com.br/aluguel-de-carros/orlando-MCO-cap.ksp"
+  }
+ ],
+ "eventos": [
+  {
+   "data": "Seg 05/04 19h",
+   "jogo": "Orlando Magic x Miami Heat",
+   "tipo": "NBA",
+   "local": "Kia Center, Orlando",
+   "obs": "Antes da semana sugerida",
+   "sugerido": false,
+   "url": "https://www.nba.com/magic/news/orlando-magic-2026-27-regular-season-schedule-released-20260813"
+  },
+  {
+   "data": "Sex 09/04 19h",
+   "jogo": "Orlando Magic x Toronto Raptors",
+   "tipo": "NBA",
+   "local": "Kia Center, Orlando",
+   "obs": "Último jogo do Magic em casa",
+   "sugerido": true,
+   "url": "https://www.nba.com/magic/news/orlando-magic-2026-27-regular-season-schedule-released-20260813"
+  },
+  {
+   "data": "Sex 09/04 19h",
+   "jogo": "Third Day",
+   "tipo": "Show",
+   "local": "Benchmark Intl Arena, Tampa",
+   "obs": "",
+   "sugerido": true,
+   "url": "https://www.eventworld.com/tampa-fl/concerts/april"
+  },
+  {
+   "data": "Sáb 10/04 19h",
+   "jogo": "Inter Miami x Charlotte FC",
+   "tipo": "MLS",
+   "local": "Nu Stadium, Miami",
+   "obs": "",
+   "sugerido": true,
+   "url": "https://www.intermiamicf.com/news/inter-miami-cf-s-2027-mls-sprint-season-schedule-unveiled"
+  },
+  {
+   "data": "Sáb 10/04 19h",
+   "jogo": "Alex Warren",
+   "tipo": "Show",
+   "local": "Benchmark Intl Arena, Tampa",
+   "obs": "",
+   "sugerido": true,
+   "url": "https://tampa-bay.events/concerts/april/"
+  },
+  {
+   "data": "Dom 11/04 18h",
+   "jogo": "Miami Heat x Orlando Magic",
+   "tipo": "NBA",
+   "local": "Kaseya Center, Miami",
+   "obs": "Último jogo da temporada regular",
+   "sugerido": true,
+   "url": "https://metheoralimomiami.com/miami-heat-home-schedule/"
+  },
+  {
+   "data": "12–15/04",
+   "jogo": "Tampa Bay Rays x Boston Red Sox",
+   "tipo": "MLB",
+   "local": "Tropicana Field, St. Petersburg",
+   "obs": "15/04 = Jackie Robinson Day",
+   "sugerido": true,
+   "url": "https://www.wusf.org/sports/2026-07-16/mlb-releases-2027-schedule-with-rays-opening-at-home-march-25-against-the-orioles"
+  },
+  {
+   "data": "Qui 15/04 20h",
+   "jogo": "Jay Wheeler – LVF Tour",
+   "tipo": "Show",
+   "local": "Orlando",
+   "obs": "",
+   "sugerido": true,
+   "url": "https://orlandoflconcerts.com/april/"
+  },
+  {
+   "data": "Sáb 17/04 17h",
+   "jogo": "Orlando City x Inter Miami",
+   "tipo": "MLS",
+   "local": "Inter&Co Stadium, Orlando",
+   "obs": "Conflita com cruzeiro 16–19/04",
+   "sugerido": true,
+   "url": "https://orlandocitysc.com/news/orlando-city-announces-2027-mls-sprint-season-schedule-presented-by-orlando-health"
+  },
+  {
+   "data": "Sáb 17/04 20h",
+   "jogo": "Noah Kahan",
+   "tipo": "Show",
+   "local": "BayCare Sound, Clearwater (Tampa)",
+   "obs": "",
+   "sugerido": true,
+   "url": "https://www.bandsintown.com/c/tampa-fl"
+  },
+  {
+   "data": "A partir de 17/04",
+   "jogo": "NBA Playoffs",
+   "tipo": "NBA",
+   "local": "A definir",
+   "obs": "Play-in 13–16/04",
+   "sugerido": false,
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season"
+  },
+  {
+   "data": "23–24/04",
+   "jogo": "Moon Crush: Zac Brown Band + Lady A",
+   "tipo": "Show",
+   "local": "Grande Lakes, Orlando",
+   "obs": "Fora da semana sugerida",
+   "sugerido": false,
+   "url": "https://onestowatch.com/live/best-concerts-america-april/"
+  },
+  {
+   "data": "Sáb 24/04 16h30",
+   "jogo": "Kenny Chesney + Eric Church + Sheryl Crow",
+   "tipo": "Show",
+   "local": "Raymond James Stadium, Tampa",
+   "obs": "Fora da semana sugerida",
+   "sugerido": false,
+   "url": "https://www.fox13news.com/news/kenny-chesney-kicks-off-2027-stadium-tour-tampa"
+  },
+  {
+   "data": "Sáb 24/04 19h30",
+   "jogo": "Phoebe Bridgers",
+   "tipo": "Show",
+   "local": "Kaseya Center, Miami",
+   "obs": "Fora da semana sugerida",
+   "sugerido": false,
+   "url": "https://www.miamiandbeaches.com/event/phoebe-bridgers-the-lost-tour/44028"
+  },
+  {
+   "data": "Qui 29/04",
+   "jogo": "Iron Maiden",
+   "tipo": "Show",
+   "local": "Raymond James Stadium, Tampa",
+   "obs": "Fora da semana sugerida",
+   "sugerido": false,
+   "url": "https://www.bandsintown.com/c/tampa-fl"
+  },
+  {
+   "data": "30/04–02/05",
+   "jogo": "Miami Marlins x Houston Astros",
+   "tipo": "MLB",
+   "local": "loanDepot park, Miami",
+   "obs": "Fora da semana sugerida",
+   "sugerido": false,
+   "url": "https://sportsbrackets.net/?p=28719"
+  },
+  {
+   "data": "Sáb 01/05 19h",
+   "jogo": "Orlando City x NYCFC",
+   "tipo": "MLS",
+   "local": "Inter&Co Stadium, Orlando",
+   "obs": "Fora da semana sugerida",
+   "sugerido": false,
+   "url": "https://orlandocitysc.com/news/orlando-city-announces-2027-mls-sprint-season-schedule-presented-by-orlando-health"
+  }
+ ]
+}
