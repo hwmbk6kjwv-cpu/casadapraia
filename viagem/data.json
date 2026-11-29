@@ -370,44 +370,124 @@
  "melhor_motivo": "Voo direto (~9h), sem conexão com os gêmeos de 3 anos, e só ~R$ 950 a mais por pessoa que a mais barata.",
  "parques": [
   {
-   "id": "q1",
-   "nome": "Disney 4 dias (1 parque/dia)",
-   "parques": "Magic Kingdom, EPCOT, Hollywood Studios, Animal Kingdom",
-   "usd_adulto": 674,
-   "usd_crianca": 654,
-   "obs": "Média de 2027 (faixa US$ 522–773 adulto); crianças 3–9 ~3% menos",
-   "fonte": "WDW Prep School",
-   "url": "https://wdwprepschool.com/how-much-does-it-cost-to-go-to-disney-world/"
+   "id": "r1",
+   "nome": "Disney 3 dias (1 parque/dia)",
+   "parques": "Ex.: Magic Kingdom, Hollywood Studios, Animal Kingdom",
+   "usd_adulto": 506,
+   "usd_crianca": 491,
+   "obs": "Meio da faixa 2027 (US$ 406–605 adulto; 391–590 criança 3–9)",
+   "fonte": "AllEars",
+   "url": "https://allears.net/2026/07/29/brace-yourself-this-is-what-a-disney-world-vacation-will-actually-cost-you-in-2027/"
   },
   {
-   "id": "q2",
-   "nome": "Universal 4 dias (park-to-park)",
+   "id": "r2",
+   "nome": "Universal 3 dias (park-to-park)",
    "parques": "Universal Studios, Islands of Adventure, Epic Universe",
-   "usd_adulto": 426,
-   "usd_crianca": 412,
-   "obs": "A partir de; inclui Hogwarts Express entre parques",
-   "fonte": "Theme Park Direct",
-   "url": "https://www.themeparkdirect.com/tickets/universal-park-to-park-tickets"
-  },
-  {
-   "id": "q3",
-   "nome": "Disney 2 dias + Universal 2 dias",
-   "parques": "2 parques Disney + Epic Universe e 1 dia Universal",
-   "usd_adulto": 655,
-   "usd_crianca": 635,
-   "obs": "Disney 2 dias média ~US$ 341 + Universal 2 dias c/ Epic US$ 314",
-   "fonte": "Inside the Magic / Theme Park Shark",
+   "usd_adulto": 431,
+   "usd_crianca": 421,
+   "obs": "Trocar de parque no mesmo dia + Hogwarts Express",
+   "fonte": "Theme Park Shark",
    "url": "https://themeparkshark.com/guides/universal-orlando-ticket-prices"
   },
   {
-   "id": "q4",
-   "nome": "Disney 4 dias + Universal 4 dias",
-   "parques": "Os 4 da Disney + os 3 da Universal",
-   "usd_adulto": 1100,
-   "usd_crianca": 1066,
-   "obs": "Soma das duas opções de 4 dias (8 dias de parque)",
-   "fonte": "WDW Prep School + Theme Park Direct",
-   "url": "https://wdwprepschool.com/how-much-does-it-cost-to-go-to-disney-world/"
+   "id": "r3",
+   "nome": "Universal 3 dias promo (1 parque/dia)",
+   "parques": "1 dia em cada: Universal Studios, Islands, Epic Universe",
+   "usd_adulto": 303,
+   "usd_crianca": 283,
+   "obs": "A partir de; sem trocar de parque no mesmo dia",
+   "fonte": "Orlando Attractions",
+   "url": "https://www.orlandoattractions.com/tickets/best-universal-studios-worldwide/epic-universe-tickets"
+  },
+  {
+   "id": "r4",
+   "nome": "Disney 2 dias + Universal 1 dia",
+   "parques": "Magic Kingdom + 1 Disney + Epic Universe",
+   "usd_adulto": 483,
+   "usd_crianca": 467,
+   "obs": "Disney 2 dias meio da faixa (US$ 341/331) + Universal 1 dia (US$ 142/136)",
+   "fonte": "AllEars + Orlando Attractions",
+   "url": "https://allears.net/2026/07/29/brace-yourself-this-is-what-a-disney-world-vacation-will-actually-cost-you-in-2027/"
+  }
+ ],
+ "roteiro": [
+  {
+   "dia": "Ter 06/04",
+   "titulo": "✈️ Chegada",
+   "texto": "Pouso em Orlando, retirada das 2 minivans, mercado (Walmart/Publix) e check-in na casa em Kissimmee.",
+   "tipo": "Chegada"
+  },
+  {
+   "dia": "Qua 07/04",
+   "titulo": "🏰 Parque 1 – Magic Kingdom",
+   "texto": "Dia inteiro no parque. Chegar na abertura; voltar para a soneca dos gêmeos se precisar.",
+   "tipo": "Parque"
+  },
+  {
+   "dia": "Qui 08/04",
+   "titulo": "🛍️ Outlet + piscina",
+   "texto": "Manhã na piscina da casa. Tarde no Orlando Vineland Premium Outlets (10 min da Disney). Noite: Disney Springs (grátis).",
+   "tipo": "Compras"
+  },
+  {
+   "dia": "Sex 09/04",
+   "titulo": "🎢 Parque 2 – Epic Universe (Universal)",
+   "texto": "Parque mais novo de Orlando. Opcional à noite: Orlando Magic x Toronto Raptors, 19h, Kia Center.",
+   "tipo": "Parque"
+  },
+  {
+   "dia": "Sáb 10/04",
+   "titulo": "🦁 Parque 3 – Animal Kingdom ou Hollywood Studios",
+   "texto": "Dia mais tranquilo para as crianças (safári, shows).",
+   "tipo": "Parque"
+  },
+  {
+   "dia": "Dom 11/04",
+   "titulo": "🌴 Rumo a Miami + Sawgrass Mills",
+   "texto": "Sai cedo (≈3h30). Para no Sawgrass Mills (maior outlet da Flórida, em Sunrise). Noite opcional: Miami Heat x Orlando Magic, 18h, Kaseya Center. Dormir em Miami (hotel 1 noite, não incluído).",
+   "tipo": "Compras"
+  },
+  {
+   "dia": "Seg 12/04",
+   "titulo": "🏖️ Miami Beach",
+   "texto": "Manhã em South Beach/Wynwood, almoço e volta para Orlando à tarde.",
+   "tipo": "Passeio"
+  },
+  {
+   "dia": "Ter 13/04",
+   "titulo": "⚾ Tampa – Rays x Red Sox",
+   "texto": "Bate-volta (≈1h30): Clearwater Beach de dia e jogo no Tropicana Field à noite.",
+   "tipo": "Jogo"
+  },
+  {
+   "dia": "Qua 14/04",
+   "titulo": "🛍️ Outlet + International Drive",
+   "texto": "Orlando International Premium Outlets e compras de mercado/eletrônicos. Noite na I-Drive (roda-gigante ICON Park).",
+   "tipo": "Compras"
+  },
+  {
+   "dia": "Qui 15/04",
+   "titulo": "🏊 Dia livre",
+   "texto": "Piscina, arrumar malas das compras. Opcional: Rays x Red Sox (Jackie Robinson Day) ou show do Jay Wheeler em Orlando.",
+   "tipo": "Livre"
+  },
+  {
+   "dia": "Sex 16/04",
+   "titulo": "🚢 Embarque do cruzeiro",
+   "texto": "Check-out da casa, 1h até Port Canaveral, embarque no Norwegian Escape (3 noites).",
+   "tipo": "Cruzeiro"
+  },
+  {
+   "dia": "Sáb 17 – Dom 18/04",
+   "titulo": "🏝️ Bahamas",
+   "texto": "Dias de cruzeiro e paradas nas Bahamas.",
+   "tipo": "Cruzeiro"
+  },
+  {
+   "dia": "Seg 19/04",
+   "titulo": "🏠 Volta",
+   "texto": "Desembarque cedo em Port Canaveral, devolução das minivans no aeroporto de Orlando e voo de volta.",
+   "tipo": "Chegada"
   }
  ]
 }

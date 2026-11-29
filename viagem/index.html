@@ -62,6 +62,10 @@ a.btn{display:inline-block;padding:7px 14px;border-radius:999px;background:linea
 .ot{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:8px;border-top:2px dashed var(--ouro);padding-top:12px}
 .ot .big{font-family:Fraunces,serif;font-size:clamp(30px,7vw,42px);font-weight:700;color:var(--noite)}.ot .pp{color:#c2307a;font-weight:800;font-size:18px}
 .pax{display:flex;flex-wrap:wrap;gap:8px}.pax span{border-radius:999px;padding:6px 14px;background:linear-gradient(135deg,rgba(109,63,209,.12),rgba(224,85,155,.12));border:1px solid var(--line);font-size:14px}.pax .kid{background:#fff4d1}
+.tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:3px dashed #dcd4f0;display:flex;flex-direction:column;gap:12px}
+.tl li{position:relative;border:1px solid var(--line);border-radius:16px;padding:12px 14px;background:#fff}
+.tl li::before{content:"";position:absolute;left:-27px;top:16px;width:14px;height:14px;border-radius:50%;background:var(--c,#6d3fd1);border:3px solid #fff;box-shadow:0 0 0 2px var(--c,#6d3fd1)}
+.tl .d{font-size:13px;font-weight:800;color:var(--c,#6d3fd1)}.tl b{display:block;font-size:17px;margin:2px 0}.tl p{margin:0;color:var(--mute);font-size:14px}
 ul.tips{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:8px}
 footer{text-align:center;color:var(--mute);font-size:13px;padding:20px}
 @media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0 3px 7.5em}.stack td::before{content:attr(data-l);float:left;width:7em;margin-left:-7.5em;color:var(--mute);font-size:13px}.stack td.n{text-align:left}}
@@ -81,7 +85,7 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:20px}
   </div>
   <svg class="castle" viewBox="0 0 560 120" aria-hidden="true"><path d="M0 120 V96 H60 V78 H70 V70 L80 54 L90 70 V78 H110 V96 H150 V64 H158 V52 L170 30 L182 52 V64 H190 V96 H222 V58 H230 V44 L244 14 L258 44 V58 H266 V40 H272 V30 L280 0 L288 30 V40 H294 V58 H302 V44 L316 14 L330 44 V58 H338 V96 H370 V64 H378 V52 L390 30 L402 52 V64 H410 V96 H450 V78 H470 V70 L480 54 L490 70 V78 H500 V96 H560 V120 Z"/></svg>
 </header>
-<nav aria-label="Seções"><a href="#pacote">🧮 Pacote</a><a href="#voos">✈️ Voos</a><a href="#casa">🏡 Casa</a><a href="#parques">🎢 Parques</a><a href="#eventos">🎆 Jogos e shows</a><a href="#cruzeiro">🚢 Cruzeiro</a><a href="#carros">🚗 Carros</a><a href="#dicas">🪄 Dicas</a></nav>
+<nav aria-label="Seções"><a href="#dia-a-dia">🗺️ Roteiro</a><a href="#pacote">🧮 Pacote</a><a href="#voos">✈️ Voos</a><a href="#casa">🏡 Casa</a><a href="#parques">🎢 Parques</a><a href="#eventos">🎆 Jogos e shows</a><a href="#cruzeiro">🚢 Cruzeiro</a><a href="#carros">🚗 Carros</a><a href="#dicas">🪄 Dicas</a></nav>
 <main>
   <div class="cards">
     <div class="card" style="--c:linear-gradient(90deg,#f6c445,#ffe9a8)"><small>💰 Voo mais barato · total 9</small><span class="v" id="c1v">—</span><p id="c1d"></p></div>
@@ -92,8 +96,15 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:20px}
   <div class="rot">
     <h2>🏰 Semana sugerida: ida 06/04 · volta 19/04 (13 dias)</h2>
     <p>Casa com piscina em Kissimmee, jogos de NBA, MLS e MLB, shows em Tampa e Orlando, e um cruzeiro de 3 noites às Bahamas no fim, voltando antes de Tiradentes.</p>
-    <div class="steps"><span>06/04 ✈️ Chegada</span><span>06–16/04 🏡 Casa</span><span>07–15/04 🎢 Parques</span><span>09–15/04 🏀⚽⚾ Jogos</span><span>16–19/04 🚢 Cruzeiro</span><span>19/04 🏠 Volta</span></div>
+    <div class="steps"><span>06/04 ✈️ Chegada</span><span>06–16/04 🏡 Casa</span><span>07, 09, 10/04 🎢 3 parques</span><span>08, 11, 14/04 🛍️ Outlets</span><span>09–15/04 🏀⚽⚾ Jogos</span><span>16–19/04 🚢 Cruzeiro</span><span>19/04 🏠 Volta</span></div>
   </div>
+
+  <section class="box" id="dia-a-dia">
+    <h2><span class="dot">🗺️</span>Roteiro sugerido dia a dia</h2>
+    <p class="note">3 dias de parque, 3 de outlets, jogos opcionais e cruzeiro no fim. Considera chegada e saída por Orlando (MCO); chegando por Fort Lauderdale (FLL), some ≈3h de estrada.</p>
+    <div class="chips" id="rchips"><button class="on" data-f="">Todos</button><button data-f="Parque">🎢 Parques</button><button data-f="Compras">🛍️ Outlets</button><button data-f="Jogo">⚾ Jogos</button><button data-f="Cruzeiro">🚢 Cruzeiro</button></div>
+    <ol class="tl" id="tl"></ol>
+  </section>
 
   <section class="orc" id="pacote">
     <h2><span class="dot">🧮</span>Monte o pacote da família</h2>
@@ -170,7 +181,8 @@ const $ = (s) => document.querySelector(s);
 const get = (k) => { try { return localStorage.getItem('fl-' + k); } catch (e) { return null; } };
 const put = (k, v) => { try { localStorage.setItem('fl-' + k, v); } catch (e) {} };
 const sel = {voo: get('voo'), casa: get('casa'), cruz: get('cruz'), carro: get('carro'), pq: get('pq')};
-let D, filtro = '';
+let D, filtro = '', rfiltro = '';
+const COR = {Parque: '#6d3fd1', Compras: '#e0559b', Jogo: '#1f9d6b', Cruzeiro: '#1e88d6', Passeio: '#f0a500', Livre: '#8a7fb0', 'Chegada': '#22195e'};
 
 function link(url, text) {
   if (typeof url !== 'string' || !/^https?:\/\//.test(url)) return document.createTextNode('—');
@@ -252,9 +264,17 @@ function render() {
   const ev = D.eventos.filter((r) => !filtro || (filtro === 'sug' ? r.sugerido : r.tipo.startsWith(filtro)));
   table('#t-ev', ev, (r) => [r.data, r.jogo, r.tipo, r.local, r.obs, link(r.url, 'Ver')], {cls: (r) => r.sugerido ? 'sug' : ''});
 
+  const tl = $('#tl'); tl.replaceChildren();
+  (D.roteiro || []).filter((r) => !rfiltro || r.tipo === rfiltro).forEach((r) => {
+    const li = document.createElement('li'); li.style.setProperty('--c', COR[r.tipo] || '#6d3fd1');
+    const a = document.createElement('span'); a.className = 'd'; a.textContent = r.dia;
+    const b = document.createElement('b'); b.textContent = r.titulo;
+    const p = document.createElement('p'); p.textContent = r.texto;
+    li.append(a, b, p); tl.appendChild(li);
+  });
   const pick = (list, id) => list.find((r) => r.id === id) || list[0];
   const v = pick(D.voos, sel.voo), h = pick(D.casas, sel.casa), c = pick(D.cruz, sel.cruz), k = pick(D.car, sel.carro), q = pick(D.pq, sel.pq);
-  const linhas = [['✈️', 'Passagens (9)', `${v.cia} · ${v.rota}`, v.total], ['🏡', 'Casa (10 noites)', h.casa, h.total], ['🚢', 'Cruzeiro (9)', `${c.navio} · ${c.datas}`, c.total], ['🚗', '2 carros (13 dias)', k.combo, k.total], ['🎢', 'Parques (9)', q.nome, q.total]];
+  const linhas = [['✈️', 'Passagens (9)', `${v.cia} · ${v.rota}`, v.total], ['🏡', 'Casa (10 noites)', h.casa, h.total], ['🚢', 'Cruzeiro (9)', `${c.navio} · ${c.datas}`, c.total], ['🚗', '2 carros (13 dias)', k.combo, k.total], ['🎢', 'Parques 3 dias (9)', q.nome, q.total]];
   const ol = $('#ol'); ol.replaceChildren();
   linhas.forEach(([i, t, d, val]) => {
     const a = document.createElement('span'); a.className = 'i'; a.textContent = i;
@@ -265,6 +285,9 @@ function render() {
   const tot = linhas.reduce((s, l) => s + l[3], 0);
   $('#ot').textContent = brl(tot); $('#opp').textContent = brl(Math.round(tot / 9));
 }
+document.querySelectorAll('#rchips button').forEach((b) => b.addEventListener('click', () => {
+  rfiltro = b.dataset.f; document.querySelectorAll('#rchips button').forEach((x) => x.classList.toggle('on', x === b)); render();
+}));
 document.querySelectorAll('#chips button').forEach((b) => b.addEventListener('click', () => {
   filtro = b.dataset.f; document.querySelectorAll('#chips button').forEach((x) => x.classList.toggle('on', x === b)); render();
 }));
