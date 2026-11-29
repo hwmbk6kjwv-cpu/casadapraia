@@ -21,6 +21,7 @@ a{color:var(--roxo)}
 .hero h1{font-size:clamp(32px,7vw,52px);line-height:1.05;margin:0;background:linear-gradient(90deg,#ffe9a8,#fff,#ffc4e1);-webkit-background-clip:text;background-clip:text;color:transparent;text-wrap:balance}
 .hero p.sub{margin:10px auto 0;max-width:560px;color:#e7e3ff}
 .heronum{position:relative;z-index:1;display:inline-flex;flex-direction:column;gap:2px;margin-top:22px;padding:14px 24px;border-radius:18px;background:rgba(255,255,255,.12);border:1px solid rgba(255,233,168,.5);backdrop-filter:blur(6px)}
+.duo{position:relative;z-index:1;display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:22px}.duo .heronum{margin:0;flex:1 1 230px;max-width:340px}.heronum.best{background:rgba(246,196,69,.18);border:2px solid #f6c445}.heronum .why{color:#fff;opacity:.9;font-size:13px;line-height:1.35;margin-top:4px}
 .heronum small{color:#ffe9a8}.heronum b{font-family:Fraunces,serif;font-size:clamp(30px,6vw,40px);font-weight:700}
 .castle{position:absolute;left:50%;bottom:-1px;transform:translateX(-50%);width:min(620px,115%);height:auto}
 .castle path{fill:#fff}
@@ -72,7 +73,10 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:20px}
   <p class="kicker">✨ Abril 2027 · Família ✨</p>
   <h1>Rumo à Flórida mágica</h1>
   <p class="sub">Orlando · Miami · Tampa — 9 viajantes, 10 a 14 dias, saindo de Curitiba ou São Paulo</p>
-  <div class="heronum"><small>Passagem mais barata hoje (por pessoa)</small><b id="h-pp">—</b><small id="h-tot">—</small></div>
+  <div class="duo">
+    <div class="heronum"><small>💰 Mais barata (por pessoa)</small><b id="h-pp">—</b><small id="h-tot">—</small></div>
+    <div class="heronum best"><small>⭐ Melhor opção (por pessoa)</small><b id="b-pp">—</b><small id="b-tot">—</small><small class="why" id="b-why"></small></div>
+  </div>
   <svg class="castle" viewBox="0 0 560 120" aria-hidden="true"><path d="M0 120 V96 H60 V78 H70 V70 L80 54 L90 70 V78 H110 V96 H150 V64 H158 V52 L170 30 L182 52 V64 H190 V96 H222 V58 H230 V44 L244 14 L258 44 V58 H266 V40 H272 V30 L280 0 L288 30 V40 H294 V58 H302 V44 L316 14 L330 44 V58 H338 V96 H370 V64 H378 V52 L390 30 L402 52 V64 H410 V96 H450 V78 H470 V70 L480 54 L490 70 V78 H500 V96 H560 V120 Z"/></svg>
 </header>
 <nav aria-label="Seções"><a href="#pacote">🧮 Pacote</a><a href="#voos">✈️ Voos</a><a href="#casa">🏡 Casa</a><a href="#eventos">🎆 Jogos e shows</a><a href="#cruzeiro">🚢 Cruzeiro</a><a href="#carros">🚗 Carros</a><a href="#dicas">🪄 Dicas</a></nav>
@@ -194,7 +198,11 @@ function prep() {
 function render() {
   const V = D.voos, m = V[0];
   $('#h-pp').textContent = brl(m.preco_pp);
-  $('#h-tot').textContent = `≈ ${brl(m.total)} para o grupo · ${m.cia}`;
+  $('#h-tot').textContent = `≈ ${brl(m.total)} para o grupo · ${m.cia} · ${m.rota} · ${m.escalas}, ${m.mala === 'Não' ? 'sem mala' : 'mala a confirmar'}`;
+  const b = V.find((r) => r.id === D.melhor) || V.find((r) => r.escalas === 'Direto') || m;
+  $('#b-pp').textContent = brl(b.preco_pp);
+  $('#b-tot').textContent = `≈ ${brl(b.total)} para o grupo · ${b.cia} · ${b.rota}`;
+  $('#b-why').textContent = D.melhor_motivo || '';
   const card = (n, r) => { $(`#c${n}v`).textContent = r ? brl(r.total) : '—'; $(`#c${n}d`).textContent = r ? `${r.cia} · ${r.rota} · ${r.datas} · ${brl(r.preco_pp)}/pessoa` : 'Sem opção'; };
   card(1, m); card(2, V.find((r) => r.escalas === 'Direto')); card(3, V.find((r) => r.rota.includes('(CWB)')));
   $('#upd').textContent = D.atualizado; $('#cb').textContent = D.cambio.toFixed(2).replace('.', ',');
