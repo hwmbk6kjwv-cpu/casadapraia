@@ -48,6 +48,7 @@ td.n,th.n{text-align:right;white-space:nowrap}
 table.pick tbody tr{cursor:pointer}table.pick tbody tr:hover td{background:#f5f0ff}
 tr.sel td{background:#ece4ff!important}tr.sel td:first-child{box-shadow:inset 4px 0 0 var(--roxo);font-weight:700}
 tr.sug td{background:#fde8f3}tr.sug td:first-child{box-shadow:inset 4px 0 0 var(--rosa);color:#c2307a;font-weight:700}
+.btns{display:flex;gap:6px;flex-wrap:wrap}a.btn.alt{background:#fff;color:var(--roxo);border:2px solid var(--roxo);padding:5px 12px}.heronum .btns{justify-content:center;margin-top:8px}
 a.btn{display:inline-block;padding:7px 14px;border-radius:999px;background:linear-gradient(135deg,var(--roxo),var(--rosa));color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
 .bars{display:flex;flex-direction:column;gap:10px}
 .bar small{display:block;color:var(--mute)}.bar .t{display:flex;align-items:center;gap:8px}
@@ -75,7 +76,7 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:20px}
   <p class="sub">Orlando · Miami · Tampa — 9 viajantes, 10 a 14 dias, saindo de Curitiba ou São Paulo</p>
   <div class="duo">
     <div class="heronum"><small>💰 Mais barata (por pessoa)</small><b id="h-pp">—</b><small id="h-tot">—</small></div>
-    <div class="heronum best"><small>⭐ Melhor opção (por pessoa)</small><b id="b-pp">—</b><small id="b-tot">—</small><small class="why" id="b-why"></small></div>
+    <div class="heronum best"><small>⭐ Melhor opção (por pessoa)</small><b id="b-pp">—</b><small id="b-tot">—</small><small class="why" id="b-why"></small><span id="b-now"></span></div>
   </div>
   <svg class="castle" viewBox="0 0 560 120" aria-hidden="true"><path d="M0 120 V96 H60 V78 H70 V70 L80 54 L90 70 V78 H110 V96 H150 V64 H158 V52 L170 30 L182 52 V64 H190 V96 H222 V58 H230 V44 L244 14 L258 44 V58 H266 V40 H272 V30 L280 0 L288 30 V40 H294 V58 H302 V44 L316 14 L330 44 V58 H338 V96 H370 V64 H378 V52 L390 30 L402 52 V64 H410 V96 H450 V78 H470 V70 L480 54 L490 70 V78 H500 V96 H560 V120 Z"/></svg>
 </header>
@@ -105,8 +106,8 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:20px}
     <h2><span class="dot">✈️</span>Passagens ida e volta</h2>
     <p class="note">Preço por pessoa visto nos buscadores. Atualizado em <span id="upd"></span>.</p>
     <div class="bars" id="bars"></div>
-    <p class="hint" style="margin-top:18px">👆 Toque para escolher o voo do pacote</p>
-    <div class="scroll"><table class="pick stack" id="t-voos"><thead><tr><th>Rota</th><th>Cia</th><th>Datas</th><th>Voo</th><th>Mala</th><th class="n">Por pessoa</th><th class="n">Total 9</th><th>Fonte</th></tr></thead><tbody></tbody></table></div>
+    <p class="hint" style="margin-top:18px">👆 Toque para escolher o voo do pacote · 🔎 “Preço agora” abre a busca ao vivo para 06/04–19/04, 7 adultos + 2 crianças</p>
+    <div class="scroll"><table class="pick stack" id="t-voos"><thead><tr><th>Rota</th><th>Cia</th><th>Datas</th><th>Voo</th><th>Mala</th><th class="n">Por pessoa</th><th class="n">Total 9</th><th>Preço agora</th><th>Fonte</th></tr></thead><tbody></tbody></table></div>
   </section>
 
   <section class="box" id="casa">
@@ -169,6 +170,17 @@ function link(url, text) {
   a.addEventListener('click', (e) => e.stopPropagation());
   return a;
 }
+const IDA = '2027-04-06', VOLTA = '2027-04-19';
+function agora(rota) {
+  const c = (rota.match(/\(([A-Z]{3})\)/g) || []).map((x) => x.slice(1, 4));
+  const w = document.createElement('span'); w.className = 'btns';
+  if (c.length < 2) { w.textContent = '—'; return w; }
+  const q = `Flights from ${c[0]} to ${c[1]} on ${IDA} through ${VOLTA} 7 adults 2 children`;
+  w.append(link('https://www.google.com/travel/flights?hl=pt-BR&curr=BRL&q=' + encodeURIComponent(q), 'Google'),
+           link(`https://www.kayak.com.br/flights/${c[0]}-${c[1]}/${IDA}/${VOLTA}/7adults/children-3-3`, 'Kayak'));
+  w.lastChild.classList.add('alt');
+  return w;
+}
 function table(id, rows, cols, opt = {}) {
   const tb = $(id + ' tbody'), heads = [...$(id).tHead.rows[0].cells].map((c) => c.textContent);
   tb.replaceChildren();
@@ -203,6 +215,7 @@ function render() {
   $('#b-pp').textContent = brl(b.preco_pp);
   $('#b-tot').textContent = `≈ ${brl(b.total)} para o grupo · ${b.cia} · ${b.rota}`;
   $('#b-why').textContent = D.melhor_motivo || '';
+  $('#b-now').replaceChildren(agora(b.rota));
   const card = (n, r) => { $(`#c${n}v`).textContent = r ? brl(r.total) : '—'; $(`#c${n}d`).textContent = r ? `${r.cia} · ${r.rota} · ${r.datas} · ${brl(r.preco_pp)}/pessoa` : 'Sem opção'; };
   card(1, m); card(2, V.find((r) => r.escalas === 'Direto')); card(3, V.find((r) => r.rota.includes('(CWB)')));
   $('#upd').textContent = D.atualizado; $('#cb').textContent = D.cambio.toFixed(2).replace('.', ',');
@@ -217,7 +230,7 @@ function render() {
     t.append(f, b); d.append(s, t); bars.appendChild(d);
   });
 
-  table('#t-voos', V, (r) => [r.rota, r.cia, r.datas, r.escalas, r.mala, brl(r.preco_pp), brl(r.total), link(r.url, r.fonte)], {key: 'voo', num: [5, 6]});
+  table('#t-voos', V, (r) => [r.rota, r.cia, r.datas, r.escalas, r.mala, brl(r.preco_pp), brl(r.total), agora(r.rota), link(r.url, r.fonte)], {key: 'voo', num: [5, 6]});
   table('#t-casa', D.casas, (r) => [r.casa, r.quartos, brl(r.brl_noite), brl(r.total), brl(r.pp), link(r.url, r.fonte)], {key: 'casa', num: [2, 3, 4]});
   table('#t-cr', D.cruz, (r) => [r.navio, r.porto, r.datas, r.noites, r.roteiro, 'US$ ' + r.usd_pp, brl(r.total), link(r.url, r.fonte)], {key: 'cruz', num: [5, 6]});
   table('#t-car', D.car, (r) => [r.combo, brl(r.par), brl(r.total), link(r.url, r.fonte)], {key: 'carro', num: [1, 2]});
